@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Homework - JS interno</title>
+</head>
+
+<body style="text-align:center;">
+
+<h2>JavaScript interno</h2>
+
+<div id="message">
+    Testo iniziale
+</div>
+
+<br>
+
+<button onclick="cambiaTesto()">Cambia testo</button>
+<button onclick="colorePurple()">Cambia colore</button>
+<button onclick="cambiaFont()">Cambia font</button>
+<button onclick="reset()">Reset</button>
+
+<script>
+
+function cambiaTesto() {
+    document.getElementById("message").innerHTML = "Testo modificato con JS interno!";
+}
+
+function colorePurple() {
+    document.getElementById("message").style.color = "purple";
+}
+
+function cambiaFont() {
+    document.getElementById("message").style.fontFamily = "impact";
+}
+
+function reset() {
+    let div = document.getElementById("message");
+    div.innerHTML = "Testo iniziale";
+    div.style.color = "black";
+    div.style.fontSize = "16px";
+    div.style.fontFamily = "Times Nwe Roman";
+}
+
+</script>
+
+</body>
+</html>
